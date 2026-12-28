@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:164E63,100:0891B2&height=200&section=header&text=Kin%20Fei%20Lee&fontSize=48&fontColor=FFFFFF&fontAlignY=35&desc=Engineer%20%2F%20Architect%20%2F%20Builder&descSize=18&descAlignY=55" width="100%" alt="Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E293B,100:334155&height=200&section=header&text=Kin%20Fei%20Lee&fontSize=48&fontColor=F1F5F9&fontAlignY=35&desc=Think.%20Build.%20Evolve.&descSize=18&descAlignY=55" width="100%" alt="Header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=2000&color=22B8CF&center=true&vCenter=true&width=600&lines=Think+in+systems.;Build+with+purpose.;Stay+curious.+Keep+building." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=2000&color=94A3B8&center=true&vCenter=true&width=600&lines=Think+in+systems.;Build+with+purpose.;Stay+curious.+Keep+building." alt="Typing SVG" />
 
 </div>
 
@@ -98,6 +98,6 @@ mindset:
 
 <code>Think in systems. Build with purpose.</code>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:164E63,100:0891B2&height=100&section=footer" width="100%" alt="Footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1E293B,100:334155&height=100&section=footer" width="100%" alt="Footer" />
 
 </div>
