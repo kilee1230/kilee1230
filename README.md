@@ -1,43 +1,103 @@
-<h1> Hello Fellow < Developers/ >! <img src = "https://raw.githubusercontent.com/kinfei/icons/main/gifs/wave.gif" width = 50px height='50px'> </h1>
+<div align="center">
 
-<div size='20px'> Hi! I'm Kin Fei. Thank You for taking the time to view my GitHub Profile :smile: 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:164E63,100:0891B2&height=200&section=header&text=Kin%20Fei%20Lee&fontSize=48&fontColor=FFFFFF&fontAlignY=35&desc=Engineer%20%2F%20Architect%20%2F%20Builder&descSize=18&descAlignY=55" width="100%" alt="Header" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=2000&color=22B8CF&center=true&vCenter=true&width=600&lines=Think+in+systems.;Build+with+purpose.;Stay+curious.+Keep+building." alt="Typing SVG" />
+
 </div>
 
-<h2> About Me <img src = "https://raw.githubusercontent.com/kinfei/icons/main/gifs/eatSleepCodeRepeat.gif" width ='100px' height='100px'/></h2>
+## ~/ about
 
-<img width="55%" align="right" alt="Github" src="https://raw.githubusercontent.com/kinfei/icons/main/gifs/git-header.svg" />
+Hey, I'm **Kin Fei** 👋
 
-- 👨‍💻 A passionate Full-Stack Software Engineer from Malaysia 🇲🇾
-- 💼 Currently building impactful products at **SEEK Asia**
+A Senior Software Engineer based in Malaysia 🇲🇾,
+currently building things at **SEEK Asia**.
+
+I enjoy designing systems, solving complex problems,
+and turning ideas into things that actually work.
+
 - ☁️ AWS Certified Solutions Architect – Professional
-- 🌱 Continuously exploring **Cloud Architecture, AI, and System Design**
-- 💬 Ask me about **React, TypeScript, JavaScript, Node.js, and AWS**
+- 🏗️ Cloud-native architecture & distributed systems
+- ⚡ Building scalable and reliable software
+- 🧪 Exploring emerging technologies and intelligent automation
+- 🔧 Always curious about how things work — and how to make them better
 
-<br/>
+## ~/ what I build
 
-<h2> Skills <img src = "https://raw.githubusercontent.com/kinfei/icons/main/gifs/code.gif" width='32px' height='32px'/></h2>
-<a href="https://github.com/kilee1230?tab=repositories&q=&type=&language=javascript&sort="><img width ='32px' height='32px' src ='https://raw.githubusercontent.com/kinfei/icons/main/icons/javascript.svg'/></a>&nbsp;
-<a href="https://github.com/kilee1230?tab=repositories&q=&type=&language=typescript&sort="><img width ='32px' height='32px' src ='https://raw.githubusercontent.com/kinfei/icons/main/icons/typescript.svg'/></a>&nbsp;
-<a href="https://github.com/kilee1230?tab=repositories&q=&type=&language=reactjs&sort="><img width ='32px' height='32px' src ='https://raw.githubusercontent.com/kinfei/icons/main/icons/reactjs.svg' /></a>&nbsp;
-<a href="https://github.com/kilee1230?tab=repositories&q=&type=&language=redux&sort="><img width ='32px' height='32px' src ='https://raw.githubusercontent.com/kinfei/icons/main/icons/redux.svg' /></a>&nbsp;
-<a href="https://github.com/kilee1230?tab=repositories&q=&type=&language=nextjs&sort="><img width ='32px' height='32px' src ='https://raw.githubusercontent.com/kinfei/icons/main/icons/nextjs.svg' /></a>&nbsp;
-<a href="https://github.com/kilee1230?tab=repositories&q=&type=&language=nodejs&sort="><img width ='32px' height='32px' src ='https://raw.githubusercontent.com/kinfei/icons/main/icons/nodejs.svg' /></a>&nbsp;
-<a href="https://github.com/kilee1230?tab=repositories&q=&type=&language=electron&sort="><img width ='32px' height='32px' src ='https://raw.githubusercontent.com/kinfei/icons/main/icons/electron.svg' /></a>&nbsp;
-<a href="https://github.com/kilee1230?tab=repositories&q=&type=&language=webpack&sort="><img width ='32px' height='32px' src ='https://raw.githubusercontent.com/kinfei/icons/main/icons/webpack.svg' /></a>&nbsp;
-<a href="https://github.com/kilee1230?tab=repositories&q=&type=&language=aws&sort="><img width ='32px' height='32px' src ='https://raw.githubusercontent.com/kinfei/icons/main/icons/aws.svg' /></a>
+```mermaid
+flowchart TD
+    A[Ideas & Problems] --> B[Cloud Architecture]
+    A --> C[Software Systems]
+    A --> D[Intelligent Tools]
 
-<br/><br/>
+    B --> E[Impactful Solutions]
+    C --> E
+    D --> E
 
-### <h2> Certification(s)</h2>
+    classDef default fill:#0D1117,stroke:#22B8CF,color:#E6EDF3
+    classDef outcome fill:#0D1117,stroke:#7EE787,color:#7EE787
+    class E outcome
+```
+
+## ~/ engineering principles
+
+```yaml
+architecture:
+  - simplicity over complexity
+  - design for scale and failure
+  - make the right trade-offs
+
+engineering:
+  - build with purpose
+  - automate the repetitive
+  - leave things better than you found them
+
+mindset:
+  - stay curious
+  - keep learning
+  - never stop building
+```
+
+## ~/ toolbox
+
+**Application Development**
+
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,graphql,redux" alt="Application Development" />
+
+**Cloud & Architecture**
+
+<img src="https://skillicons.dev/icons?i=aws,dynamodb,docker" alt="Cloud Architecture" />
+
+![Lambda](https://img.shields.io/badge/Lambda-232F3E?style=flat-square&logo=awslambda&logoColor=FF9900)
+![ECS](https://img.shields.io/badge/ECS-232F3E?style=flat-square&logo=amazonecs&logoColor=FF9900)
+![SQS](https://img.shields.io/badge/SQS-232F3E?style=flat-square&logo=amazonsqs&logoColor=FF4F8B)
+![Step Functions](https://img.shields.io/badge/Step_Functions-232F3E?style=flat-square)
+![CDK](https://img.shields.io/badge/AWS_CDK-232F3E?style=flat-square)
+
+**Engineering & Developer Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,jest,webpack,vscode" alt="Engineering Tools" />
+
+![Buildkite](https://img.shields.io/badge/Buildkite-0D1117?style=flat-square&logo=buildkite&logoColor=14CC80)
+![Datadog](https://img.shields.io/badge/Datadog-0D1117?style=flat-square&logo=datadog&logoColor=632CA6)
+![Cursor](https://img.shields.io/badge/Cursor-0D1117?style=flat-square&logo=cursor&logoColor=white)
+
+## ~/ certifications
+
 <a href="https://www.credly.com/badges/86b0c9a2-6fa7-443e-9eea-36ebd03d75fc"><img src="https://images.credly.com/images/2d84e428-9078-49b6-a804-13c15383d0de/image.png" width="120" height="120" alt="AWS Certified Solutions Architect – Professional" /></a>
 <a href="https://www.credly.com/badges/23f29fde-be94-4c63-8417-337216a8b221"><img src="https://images.credly.com/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" width="120" height="120" alt="AWS Certified Solutions Architect – Associate" /></a>
 <a href="https://www.credly.com/badges/9fb6f719-7bec-4ae3-85c1-d951c32ab0c1"><img src="https://images.credly.com/images/b9feab85-1a43-4f6c-99a5-631b88d5461b/image.png" width="120" height="120" alt="AWS Certified Developer – Associate" /></a>
 
-<br/>
+## ~/ github activity
 
-<h2>📊 My GitHub Stats</h2>
-<a href="https://github.com/kilee1230"><img
-  height="170"
-  src="https://github-stats-extended.vercel.app/api/top-langs?username=kilee1230&layout=compact&theme=transparent&hide_border=true&langs_count=6"
-  alt="Most Used Languages"
-/></a>
+<a href="https://github.com/kilee1230"><img height="170" src="https://github-stats-extended.vercel.app/api/top-langs?username=kilee1230&layout=compact&theme=transparent&hide_border=true&langs_count=6" alt="Most Used Languages" /></a>
+
+---
+
+<div align="center">
+
+<code>Think in systems. Build with purpose.</code>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:164E63,100:0891B2&height=100&section=footer" width="100%" alt="Footer" />
+
+</div>
